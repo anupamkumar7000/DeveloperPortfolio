@@ -26,3 +26,4 @@ REPORT="$HOME/DeveloperPortfolio-Git/ShellScripts/sysinfo_report.txt"
 
 echo "Report saved successfully: $REPORT"
 cat "$REPORT"
+echo "Report generated successfully."
